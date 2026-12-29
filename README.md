@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi there! 👋 I'm Anuradha Pawar
 
-<!--
-**pawaranuradha167-oss/pawaranuradha167-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack Developer | BCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA student passionate about technology, programming, and building useful web applications.
+
+### 🚀 About Me
+- 🎓 BCA Student
+- 💻 Interested in Full Stack Development
+- 🌱 Currently learning React, JavaScript, Python and MySQL
+- 🔍 Exploring Backend Development
+- 🎯 Goal: Become a skilled Software Developer
+
+### 💻 Technical Skills
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- MySQL
+- Java
+- Python (Learning)
+
+### 📂 Projects
+- KitchenNest – Homemade Food Marketplace
+- SpeakAI – English Speaking Practice Platform
+
+### 📈 My Goals
+- Build real-world projects
+- Improve coding and problem-solving skills
+- Learn Backend Development
+- Contribute to GitHub
+
+### 📫 Connect With Me
+- LinkedIn: Coming Soon
+
+---
+⭐ Thanks for visiting my profile!
